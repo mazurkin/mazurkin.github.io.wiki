@@ -1,1 +1,1 @@
-Welcome to the mazurkin.github.io wiki!
+Blog for https://mazurk.in
