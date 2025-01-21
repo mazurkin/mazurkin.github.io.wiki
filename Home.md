@@ -1,5 +1,5 @@
 ### 2025-01-21
-An example of (Telegram AI chat client)[https://github.com/mazurkin/telegpt]
+An example of [Telegram AI chat client](https://github.com/mazurkin/telegpt)
 
 
 ### 2024-10-11
