@@ -19,6 +19,10 @@ VisiData isolated Conda environment:
 MLFlow server environment:
 - https://github.com/mazurkin/mlflow
 
+### 2025-05-18
+Kalman filter simulation:
+- https://github.com/mazurkin/kalman-2d-simulator
+
 ### 2025-01-21
 An example of [Telegram AI chat client](https://github.com/mazurkin/telegpt)
 
