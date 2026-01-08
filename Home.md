@@ -3,7 +3,7 @@ Isolated environment for LTX-2 text-to-video model:
 - https://github.com/mazurkin/ltx2
 
 ### 2026-01-02
-Fine-tuning of LLM using the materials с сайта kremlin.ru:
+Fine-tuning of LLM using the materials from the kremlin.ru web-site:
 - https://github.com/mazurkin/ptn
 - https://huggingface.co/mazurkin/ptn-GGUF
 
